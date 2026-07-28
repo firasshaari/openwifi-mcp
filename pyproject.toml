@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openwifi-mcp"
+version = "0.1.0"
+description = "MCP servers exposing OpenWiFi triage tools (Jira tickets, kernel patches, build orchestration) to Claude Code."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Firas Shaari" }]
+dependencies = [
+    "fastmcp>=3.0",
+    "httpx>=0.28",
+]
+
+[project.scripts]
+openwifi-mcp-jira    = "openwifi_mcp.jira:main"
+openwifi-mcp-patches = "openwifi_mcp.patches:main"
+openwifi-mcp-build   = "openwifi_mcp.build:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

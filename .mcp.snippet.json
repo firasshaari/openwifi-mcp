@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "openwifi-jira": {
+      "type": "stdio",
+      "command": "/Users/firasshaari/Documents/80211Networks/openwifi-mcp/.venv/bin/python",
+      "args": ["-m", "openwifi_mcp.jira"],
+      "env": {
+        "TICKET_INDEX_URL": "http://10.0.127.240:20504"
+      }
+    },
+    "openwifi-patches": {
+      "type": "stdio",
+      "command": "/Users/firasshaari/Documents/80211Networks/openwifi-mcp/.venv/bin/python",
+      "args": ["-m", "openwifi_mcp.patches"],
+      "env": {
+        "PATCH_SEARCH_URL": "http://10.0.127.240:20503"
+      }
+    },
+    "openwifi-build": {
+      "type": "stdio",
+      "command": "/Users/firasshaari/Documents/80211Networks/openwifi-mcp/.venv/bin/python",
+      "args": ["-m", "openwifi_mcp.build"],
+      "env": {
+        "CLAUDE_OPENWIFI_ROOT": "/Users/firasshaari/Documents/80211Networks/Claude-OpenWiFi"
+      }
+    }
+  }
+}
